@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Personal data — your voice and practice logs
+data/recordings/
+data/takes.csv
+data/phones.csv
+
+# Native audio from Wikimedia Commons (re-downloaded by harvest_common.py)
+data/audio/
+
+# Large derived file (regenerate with calibrate_phones.py)
+data/calibration_phones.csv

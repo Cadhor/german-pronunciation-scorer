@@ -1,0 +1,10 @@
+torch>=2.6
+transformers
+huggingface_hub
+numpy
+scipy
+soundfile
+sounddevice
+rich
+requests
+wordfreq
